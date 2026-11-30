@@ -23,7 +23,8 @@ _Area C writes this section._
 
 ## References
 
-_Area C collects these._
+- Nussinov R, Pieczenik G, Griggs JR, Kleitman DJ (1978). Algorithms for loop matchings. SIAM J. Appl. Math. 35(1):68–82. doi:10.1137/0135006
+- Nussinov R, Jacobson AB (1980). Fast algorithm for predicting the secondary structure of single-stranded RNA. PNAS 77(11):6309–6313. doi:10.1073/pnas.77.11.6309
 
 ## Folder layout
 
